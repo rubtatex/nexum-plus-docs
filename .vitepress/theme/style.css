@@ -1,0 +1,18 @@
+/* The accent of Nexum+ is #00bd7e. Text needs a darker one on a light page. */
+:root {
+  --vp-c-brand-1: #007a52;
+  --vp-c-brand-2: #00915f;
+  --vp-c-brand-3: #00805a;
+  --vp-c-brand-soft: rgb(0 189 126 / 14%);
+}
+
+.dark {
+  --vp-c-brand-1: #00bd7e;
+  --vp-c-brand-2: #00a56e;
+  --vp-c-brand-3: #00805a;
+  --vp-c-brand-soft: rgb(0 189 126 / 16%);
+}
+
+.VPNavBarTitle .title {
+  color: var(--vp-c-text-1);
+}

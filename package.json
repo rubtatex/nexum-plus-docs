@@ -1,0 +1,17 @@
+{
+  "name": "nexum-plus-docs",
+  "private": true,
+  "description": "Documentation of Nexum+",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "vitepress dev",
+    "build": "vitepress build",
+    "preview": "vitepress preview"
+  },
+  "devDependencies": {
+    "vitepress": "1.6.4"
+  }
+}
