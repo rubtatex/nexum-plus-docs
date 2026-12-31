@@ -2,8 +2,8 @@
 
 Drives the two-channel e-stim box 2B, over its Digital Link cable.
 
-::: warning Status
-Not tried on a real box yet.
+::: tip Status
+Tried on a 2B with firmware 2.106, on a Raspberry Pi.
 :::
 
 ## What you need

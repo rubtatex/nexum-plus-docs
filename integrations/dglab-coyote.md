@@ -3,7 +3,7 @@
 Drives the two-channel e-stim boxes Coyote 2.0 and Coyote 3.0, over Bluetooth.
 
 ::: warning Status
-Not tried on a device yet. The official documentation of DG-LAB leaves a few points open, such as which output of the 2.0 is A
+Tried on a Coyote 3.0. The 2.0 is not tried on a device yet. The official documentation of DG-LAB leaves a few points open, such as which output of the 2.0 is A
 and which is B. Check both before you use it.
 :::
 
