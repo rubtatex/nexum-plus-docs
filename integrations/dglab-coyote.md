@@ -2,16 +2,13 @@
 
 Drives the two-channel e-stim boxes Coyote 2.0 and Coyote 3.0, over Bluetooth.
 
-::: warning Status
-Tried on a Coyote 3.0. The 2.0 is not tried on a device yet. The official documentation of DG-LAB leaves a few points open, such as which output of the 2.0 is A
-and which is B. Check both before you use it.
-:::
-
 ## What you need
 
 - A Coyote 2.0 or 3.0.
 - A Bluetooth adapter on the machine of Nexum+. A Raspberry Pi 4 or 5 has one.
 - The application of DG-LAB closed, or disconnected from the box.
+
+On a Coyote 2.0, check which output is A and which is B before you use it: the documentation of DG-LAB does not say.
 
 ## Add it
 

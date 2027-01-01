@@ -80,6 +80,10 @@ safer than staying. From `high`, `null` is only accepted if the driver has a `st
   Never keep it closed by yourself.
 - `isAdjustable: true`: for what you cannot judge, such as the outputs of a device that people build. Declare the most cautious `safeValue` and
   `sensitivity`: whoever configures the device may choose others. `stop` is then required, and must use the `safeValues` it receives.
+- `isPersonOnly: true`: for what no program may do by itself, such as re-arming after an emergency stop. A signed-in person and an API token
+  may send it; an automation, a pattern and an AI assistant are refused with `person_only`. Its `safeValue` is `null`, since the server never
+  sends it, and it goes with neither `pattern`, `isAdjustable` nor `isStopOptional`. It is there since the SDK 1.1: an earlier server refuses
+  the description, so leave the capability out when the entry has no `audio`.
 
 ## Driver
 

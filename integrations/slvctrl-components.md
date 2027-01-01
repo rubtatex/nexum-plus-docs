@@ -3,10 +3,6 @@
 Drives the open-hardware components of SlvCtrl+, which have their own board and are plugged in over USB. Each one says what it is and what it can do. Nexum+
 shows it.
 
-::: warning Status
-Not tried on a real component yet.
-:::
-
 ## Add it
 
 It is not detected. Plug it in, enable *SlvCtrl+ components*, press *Add a device*, and choose the port. Do this for each component.

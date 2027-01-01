@@ -22,7 +22,7 @@ actions:
 
 | Key | Content |
 | --- | --- |
-| `triggers` | What starts it, any of them. Without it, it starts by hand only. 20 at most |
+| `triggers` | What starts it, any of them. Without it, or with a `button` alone, it starts by hand only. 20 at most |
 | `conditions` | What must be true when a trigger fires, all of them. A start by hand ignores them |
 | `when_running` | What a trigger does while it runs already: `ignore` (default) or `restart` |
 | `allow_critical_unattended` | See [critical controls](#critical-controls) |
@@ -47,6 +47,7 @@ An unknown key is an error. Anchors, aliases and tags of YAML are not accepted.
 | `attribute` or `capability`, with `changes: true` | When the value changes |
 | `device`, with `becomes: available` or `unavailable` | When the device comes or goes |
 | `automation`, with `ends: completed`, `stopped`, `failed` or `any` | When another automation ends |
+| `button: true`, or `button: 'Good evening'` | Never by itself: it is the start by hand, and its text, 40 characters at most, is written on the button in place of *Start*. One at most |
 
 `above` and `below` can go together. For a trigger to fire again, the value must stop suiting first. Two automatic starts are at least one second
 apart.
@@ -204,6 +205,11 @@ same control, or when the automation is stopped.
 
 [Limits](/guide/safety#limits) apply to every point. If the pattern rises faster than the *Maximum rise*, the device follows
 more slowly.
+
+## Controls kept for a person
+
+A few controls can only be used by a person, such as re-arming an Airbox after its emergency stop. The editor does not offer them, and a
+text that uses one is not saved.
 
 ## Critical controls
 

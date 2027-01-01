@@ -3,9 +3,13 @@
 Nexum+ reaches each kind of device through an **integration**. The official ones come with the server, and all of them are disabled until
 you need them. The [overview](/integrations/) lists them.
 
+![The list of devices, one of them unreachable](../images/devices.png)
+
 ## Add a device
 
-Open *Integrations*. You need the right *Manage integrations*, which only an administrator has at first.
+Open *Settings*, then *Integrations*. You need the right *Manage integrations*, which only an administrator has at first.
+
+![Adding a virtual device: its number of channels and whether it has a lock](../images/device-add.png){width=492}
 
 **If the device is under *Detected***: press *Enable* if its integration is not enabled yet, then *Add*. Nexum+ looks around for as long as the page
 is open. *Ignore* hides something you do not want to add; *Ignored* shows it again.

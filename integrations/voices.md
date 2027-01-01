@@ -1,21 +1,17 @@
 # Voices
 
-Says texts on the audio output of the server. An [automation](/guide/automations) can use it to speak.
-
-::: warning Status
-Not tried on a Raspberry Pi yet.
-:::
+Says texts. You choose [where they are heard](/guide/audio): on the server, in a browser, on a speaker. An [automation](/guide/automations) can use it to speak.
 
 ## What you need
 
-Nexum+ on Linux, with a speaker, and one of these speech engines. **Nexum+ does not install them.**
+Nexum+ on Linux, and one of these speech engines. **Nexum+ does not install them.**
 
 | Engine | Sound | Needs |
 | --- | --- | --- |
 | Piper | Natural | The program `piper`, and a voice: a file `.onnx` with its `.onnx.json` next to it |
 | eSpeak NG | Robotic, light | `sudo apt install espeak-ng` |
 
-The program `aplay` is needed too: `sudo apt install alsa-utils`.
+To hear it on the server itself, the program `aplay` is needed too: `sudo apt install alsa-utils`.
 
 Put Piper and its voices where the service can read them, such as `/opt/piper`. **It cannot read `/home`.**
 
@@ -23,10 +19,10 @@ Put Piper and its voices where the service can read them, such as `/opt/piper`. 
 
 It is not detected. Enable *Voices* and press *Add a device*.
 
-1. Choose a name, the engine and the audio output.
+1. Choose a name and the engine.
 2. For Piper, give the path of the program and of the voice. For eSpeak NG, choose the language.
 
-Add one device per voice.
+Add one device per voice. Where it is heard is on the page of the device, in the card *Sound*.
 
 ## Controls
 
@@ -51,7 +47,6 @@ actions:
 
 | Message | What to do |
 | --- | --- |
-| *aplay was not found on the server* | `sudo apt install alsa-utils` |
 | *espeak-ng was not found on the server* | `sudo apt install espeak-ng` |
 | *The program must be named piper* | Give the path of the file `piper` or `piper-tts` itself |
 | *Piper was not found at this path*, *The voice was not found at this path* | Check the path, and that it is not under `/home` |

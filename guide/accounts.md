@@ -1,7 +1,9 @@
 # Accounts and tokens
 
-Give each person their own account, so that you can decide what they may do and see who did what. Accounts are on the page *Users*, for those with the right
+Give each person their own account, so that you can decide what they may do and see who did what. Accounts are in *Settings*, on the page *Users*, for those with the right
 *Manage users and roles*.
+
+![Three accounts and the roles they can have](../images/users.png){width=600}
 
 ## Roles
 
@@ -27,6 +29,8 @@ Three roles are provided and cannot be changed.
 | Manage users and roles | yes | | |
 
 For anything else, *Create a role*, or *Duplicate* an existing one, and choose the rights one by one. A role that accounts still have cannot be deleted.
+
+![The permissions of a role](../images/role.png){width=400}
 
 ## Restrictions
 
@@ -57,10 +61,20 @@ After 5 attempts to sign in within 5 minutes, an account is refused from that ad
 
 ## Access tokens
 
-A token lets a program use Nexum+ in your name, through the [API](/develop/api), without your password.
+A token lets a program use Nexum+ in your name, without your password. There are two kinds, chosen when you create it
+and never changed afterwards:
 
-In *Account*, press *Create a token*. Give it a name, the rights it needs, and restrictions as for an account. It is
-shown **once**: copy it at once. *Revoke* ends it.
+| Kind | For | Works on | Can hold |
+| --- | --- | --- | --- |
+| **API** | Your own programs | The [API](/develop/api) and its realtime channel | Any right you hold, except those listed below |
+| **MCP** | An [AI assistant](/guide/assistants) | The MCP server only | *See the devices*, *Drive the devices*, *Stop everything*, *Start automations*, *Read the log and the history* |
+
+In *Account*, press *Create a token*. Choose its kind, give it a name, tick the rights it needs, and add restrictions as for an
+account. **A token has no right unless you tick it**: with none ticked, it cannot be created. It is shown **once**: copy it at
+once. *Revoke* ends it.
+
+An MCP token is refused everywhere but on the MCP server, and an API token is refused there. **An MCP token can never release
+the general stop.** An API token can, if you give it *Release the stop*.
 
 A token never exceeds your account: if yours is restricted later, the token follows. The log names the token behind each command.
 

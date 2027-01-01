@@ -1,13 +1,11 @@
 # Updates and backups
 
-::: warning Status
-Updating was tried on one machine only: a Raspberry Pi 4 under Debian 13, with versions that did not come from GitHub.
-:::
-
 ## Update from the interface
 
-Open *System*. The card *Update* shows your version and, when there is one, the later version with its notes. You need the right
+Open *Settings*, then *System*. The card *Update* shows your version and, when there is one, the later version with its notes. You need the right
 *Update the server*, which only an administrator has at first. An [access token](/guide/accounts#access-tokens) can never do this.
+
+![A new version is available, with its notes and the Install button](../images/update.png){width=560}
 
 1. Press *Install*. The server downloads the version, compares it with its published SHA-256 and tries its program. **Nothing has changed yet.**
 2. Read what is shown, then press *Install* again. The server refuses commands, brings devices to their safe values, **opens every lock**,

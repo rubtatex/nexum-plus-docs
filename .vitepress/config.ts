@@ -8,8 +8,13 @@ export default defineConfig({
   lang: 'en',
   title: 'Nexum+',
   description: 'Documentation of Nexum+, a self-hosted server that drives connected adult devices.',
-  srcExclude: ['README.md'],
+  srcExclude: ['README.md', 'scripts/**'],
+  head: [
+    ['link', { rel: 'icon', type: 'image/svg+xml', href: `${base}logo.svg` }],
+    ['meta', { name: 'theme-color', content: '#00bd7e' }],
+  ],
   themeConfig: {
+    logo: { src: '/logo.svg', alt: '' },
     search: { provider: 'local' },
     outline: [2, 3],
     nav: [
@@ -33,10 +38,13 @@ export default defineConfig({
           { text: 'Safety', link: '/guide/safety' },
           { text: 'Devices', link: '/guide/devices' },
           { text: 'Dashboards', link: '/guide/dashboards' },
+          { text: 'Sound', link: '/guide/audio' },
           { text: 'Automations', link: '/guide/automations' },
           { text: 'Rules reference', link: '/guide/rules' },
           { text: 'Scripts reference', link: '/guide/scripts' },
+          { text: 'Blueprints', link: '/guide/blueprints' },
           { text: 'Community integrations', link: '/guide/community' },
+          { text: 'AI assistants (MCP)', link: '/guide/assistants' },
         ],
       },
       {
@@ -73,6 +81,7 @@ export default defineConfig({
           { text: 'Reaching the hardware', link: '/develop/transports' },
           { text: 'Patterns', link: '/develop/patterns' },
           { text: 'Cards', link: '/develop/cards' },
+          { text: 'Sound', link: '/develop/audio' },
           { text: 'Translations', link: '/develop/translations' },
           { text: 'Tests', link: '/develop/testing' },
           { text: 'Pack and publish', link: '/develop/publishing' },

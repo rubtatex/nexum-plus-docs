@@ -35,6 +35,8 @@ This example is for Node. A page from another site cannot connect.
 | `{ id, type: "pattern", device, capability, pattern }` | |
 | `{ id, type: "end_pattern", device, capability }` | |
 | `{ id, type: "stop" }`, `{ id, type: "release" }` | The general stop |
+| `{ id, type: "audio_on", client, name, ready }`, `{ id, type: "audio_off" }` | [Play the sounds](/develop/audio#play-sounds-in-a-client) meant for this browser or app |
+| `{ id, type: "audio_report", stream, state, reason }` | What became of a sound |
 | `{ id, type: "ping" }` | |
 
 A message holds 256 KB at most.
@@ -49,6 +51,8 @@ A message holds 256 KB at most.
 | `{ type: "patch", topic, changes, removed }` | What changed since |
 | `{ type: "closed", topic }` | The subject is gone, or you may no longer see it |
 | `{ type: "identity", identity }` | What you may do has changed |
+| `{ type: "audio_play", stream, url }`, `{ type: "audio_stop", stream }` | Play this sound, or make it silent at once |
+| `{ type: "audio_client", client, name }`, `{ type: "audio_off" }` | The client was renamed, or forgotten |
 | `{ type: "server", version }` | The version of the server, when you connect |
 
 Results may come in another order than your messages, since each comes when its work is done.
@@ -66,6 +70,7 @@ A topic is a flat list of values. It sends a change at most every 100 ms.
 | `device/<id>` | `devices.view` | `available`, `attribute.<key>`, `capability.<key>`, `limit.<key>.max`, `limit.<key>.maxRise`, `pattern.<key>`, `kept.<key>`, `revision` |
 | `access` | `devices.view` | What you may do: `<id>.<capability>.refusal`, `.max`, `.maxFrom` |
 | `safety` | `safety.stop` | The general stop, and its result for each device |
+| `audio` | `devices.view` | The audio outputs, and where sounds are heard by default |
 | `automations` | `devices.view` | Of each automation: its name, whether it runs, why you may not start it |
 | `automation/<id>` | `devices.view` | What it does now, and what comes next |
 | `dashboards` | `devices.view` | The dashboards you see |

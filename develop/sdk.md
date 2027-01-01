@@ -2,6 +2,10 @@
 
 The SDK is frozen since its version 1.0.0. Its version is not the one of the server.
 
+| Version | Added |
+| --- | --- |
+| 1.1.0 | [Sound](/develop/audio): `audio` of the entry, `playsAudio` of a device, `FakeAudio` for tests. [`isPersonOnly`](/develop/devices#special-cases) of a capability |
+
 | Import | Content |
 | --- | --- |
 | `@nexumplus/sdk` | `defineIntegration`, the types of devices, flows and entries, and the helpers |

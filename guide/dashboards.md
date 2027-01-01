@@ -9,6 +9,8 @@ A dashboard only arranges things. A card gives nobody more rights: the same [lim
 
 In the menu next to the title of the page, choose *Edit*. You need the right *Edit dashboards*, which administrators and controllers have.
 
+![A dashboard being edited: buttons move and widen each card, and add cards and sections](../images/dashboard-edit.png){width=520}
+
 A dashboard is made of **sections**, with an optional title. Each holds **cards** in an order. A card is normal or wide.
 
 | Card | Shows |

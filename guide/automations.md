@@ -7,15 +7,24 @@ There are two kinds:
 - **Rules**: a list of actions, made in a visual editor or written as text. This suits most needs. See the [reference](/guide/rules).
 - **Script**: JavaScript, for what rules cannot say. See the [reference](/guide/scripts).
 
+A [blueprint](/guide/blueprints) is an automation written by someone else, in which you only fill in your devices and your values.
+
 To try them without risk, use a [virtual device](/integrations/virtual).
 
 ## Create one
 
-On the page *Automations*, press *New automation*, then *Rules* or *Script*. You need the right *Manage automations*, which administrators and
-controllers have.
+On the page *Automations*, press *New automation*, then *Rules*, *Script* or *From a blueprint*. You need the right *Manage automations*, which
+administrators and controllers have.
+
+![The visual editor: two triggers, a condition and four actions](../images/automation-editor.png){width=520}
+
+An automation without a trigger is started with its button *Start*, on its page, in the list and on its card of a dashboard. The trigger
+*Button* gives that button a text of your own.
 
 For rules, *Visual* and *Text* show the same automation in two ways. You can go from one to the other at any time, and your
 comments stay in the text. *Insert a reference* writes the name of a device and of its control for you.
+
+![The same automation in the text editor](../images/automation-text.png){width=520}
 
 Problems are shown as you write, with their line. An automation with errors cannot be saved. One that was right may get errors later, when a device it
 uses is removed: it then no longer starts.
@@ -34,6 +43,8 @@ deleted, disabled or expired, it cannot start until someone else saves it.
 So starting an automation can do more than you could do by hand. That is why each one says which roles may start it.
 
 ## While it runs
+
+![A running automation: the step under way, the time left, the next step and what it drives](../images/automation-run.png)
 
 Its page, or its card on a dashboard, shows:
 

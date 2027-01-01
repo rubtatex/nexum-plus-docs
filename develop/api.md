@@ -7,7 +7,7 @@ permission it needs, and `x-session-only` for what an access token can never do.
 
 ## Authentication
 
-Create an [access token](/guide/accounts#access-tokens) in the interface, with only the rights your program needs. Send it with each request:
+Create an [access token](/guide/accounts#access-tokens) of the kind **API** in the interface, with only the rights your program needs. Send it with each request:
 
 ```sh
 curl -H "Authorization: Bearer $TOKEN" http://192.168.1.20/api/v1/devices
@@ -84,10 +84,12 @@ Rely on `code`. `message` is for developers, except with `command_refused`, wher
 | `value_out_of_range`, `invalid_value` | The value does not suit |
 | `device_not_allowed`, `sensitivity_too_high` | A restriction of the account or token |
 | `token_not_allowed` | A token can never do this |
+| `mcp_token_only` | An MCP token was used here: it only works on the MCP server |
+| `person_only` | Only a person may send this command: not an automation, a pattern or an assistant |
 | `command_refused` | The device refused, and says why |
 | `delivery_failed`, `delivery_timeout` | It did not leave, or got no answer |
 | `unknown_host` | The server does not know this name |
 
 ## Assistants
 
-An MCP server, through which an assistant could see and drive devices within the rights of its access token, is planned after 1.0. It does not exist yet.
+An assistant does not use this API: it goes through the [MCP server](/guide/assistants), at `/api/v1/mcp`, with a token of its own kind.

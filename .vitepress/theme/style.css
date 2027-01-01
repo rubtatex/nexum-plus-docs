@@ -16,3 +16,54 @@
 .VPNavBarTitle .title {
   color: var(--vp-c-text-1);
 }
+
+.VPNavBarTitle .logo {
+  height: 26px;
+}
+
+/* Screenshots of the interface: its dark theme, whatever the theme of the page. */
+.vp-doc p > img,
+.vp-doc .shots img {
+  display: block;
+  margin: 0 auto;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 10px;
+}
+
+/* The banner brings its own corners. */
+.vp-doc .banner {
+  display: block;
+  width: 100%;
+  margin-bottom: 24px;
+}
+
+/* A computer and a phone side by side, at the same height. */
+.vp-doc .shots {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 16px;
+  margin: 24px 0;
+}
+
+/* Each takes a width in proportion to its shape (1280 by 800, and 390 by 844), so that both end at the same height. */
+.vp-doc .shots .wide {
+  flex: 1.6 1 0;
+  min-width: 0;
+}
+
+.vp-doc .shots .phone {
+  flex: 0.462 1 0;
+  min-width: 0;
+}
+
+/* Too small to read side by side on a phone. */
+@media (max-width: 640px) {
+  .vp-doc .shots .phone {
+    display: none;
+  }
+
+  .vp-doc .shots .wide {
+    flex: 1 1 100%;
+  }
+}

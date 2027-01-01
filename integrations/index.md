@@ -1,6 +1,6 @@
 # Official integrations
 
-They come with the server. Enable the ones you need on the page [*Integrations*](/guide/devices).
+They come with the server. Enable the ones you need on the page [*Integrations*](/guide/devices), in *Settings*.
 
 | Integration | Drives | Through | Found by itself |
 | --- | --- | --- | --- |
@@ -15,9 +15,8 @@ They come with the server. Enable the ones you need on the page [*Integrations*]
 
 Those that are not found by themselves use a cable whose chip is in many other products. You choose the port.
 
-::: warning Status
-**None of these integrations has driven real hardware yet.** They were written from the documentation of the devices and tried against
-simulated ones. Try the first time with the electrodes or the toy off the body, start low, and check that *Stop everything* works on your own device.
+::: warning The first time
+Try with the electrodes or the toy off the body, start low, and check that *Stop everything* works on your own device.
 :::
 
 Another device may have a [community integration](/guide/community), or you can [write one](/develop/).

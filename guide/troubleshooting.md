@@ -24,8 +24,11 @@ sudo journalctl -u nexum-plus -n 50
 **The page does not open.** Check that the service runs with `systemctl status nexum-plus`. Use the address of the machine, with its port if it is not 80,
 and `http://`, not `https://`.
 
-**The page does not open under a name, but opens under the IP address.** Names with `.local` need `avahi-daemon` on the machine. For another name, the server
-answers `unknown_host` until you [allow it](/guide/settings#other-names).
+**`http://nexum.local` does not open, but the IP address does.** Look at *Settings*, *System*, [*Name on the network*](/guide/settings#name-on-the-network):
+the server may be `nexum-2.local` because another one has the name, or the name may be off. Some networks do not pass these names
+from one device to another, such as a guest Wi-Fi: use the IP address there. The name of the machine itself, such as
+`raspberrypi.local`, needs `avahi-daemon` on the machine. For any other name, the server answers `unknown_host` until you
+[allow it](/guide/settings#other-names).
 
 **Too many attempts.** Wait 5 minutes before you sign in again.
 

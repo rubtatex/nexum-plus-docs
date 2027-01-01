@@ -21,8 +21,8 @@ A restart brings devices to their safe values and opens every lock.
 
 ## Other names
 
-The server answers only to names it knows: any IP address, `localhost`, the name of the machine, and that name followed by
-`.local`. For any other name it refuses with the code `unknown_host`. This prevents a page on the internet from reaching
+The server answers only to names it knows: any IP address, `localhost`, the name of the machine, that name followed by
+`.local`, and its [name on the network](#name-on-the-network). For any other name it refuses with the code `unknown_host`. This prevents a page on the internet from reaching
 your server through your browser.
 
 If you gave the machine another name in your router or in a local DNS, add it:
@@ -30,6 +30,33 @@ If you gave the machine another name in your router or in a local DNS, add it:
 ```ini
 NEXUM_ALLOWED_HOSTS=nexum.home.arpa
 ```
+
+## Name on the network
+
+In the interface, under *Settings*, *System*, the card *Name on the network*. You need the right *Manage the system*.
+
+| | |
+| --- | --- |
+| *On* | Whether the server announces a name |
+| *Name* | `nexum` by default: lowercase letters, digits and dashes. The address is this name followed by `.local` |
+| *Address* | The address to open, with the name the server really has |
+
+![The card Name on the network: the name is on, and the address is http://nexum.local](../images/network-name.png)
+
+When the server has no name, a state takes the place of the address:
+
+| State | Meaning |
+| --- | --- |
+| *Checking…* | The server asks the network whether the name is free |
+| *Used by another device* | The name and those that follow it, `nexum-2` to `nexum-9`, are all taken: none is announced |
+| *Off* | The name is turned off |
+| *No network* | The machine has no network for now. The server tries again by itself |
+| *This machine only* | `NEXUM_HOST` is `127.0.0.1`: nobody else can reach the server, so nothing is announced |
+
+- When another machine already has the name, the server takes the next one, `nexum-2.local`, and keeps it from one start to the next.
+- After you change the name, open the new address and sign in again: a browser keeps a session for one name.
+- The server only accepts the name it has: `nexum-2.local` is refused by the server that is `nexum.local`.
+- The name is announced over mDNS, on IPv4, on the local network only. It does not change the name of the machine.
 
 ## The service itself
 

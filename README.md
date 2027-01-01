@@ -7,6 +7,8 @@ The documentation site of [Nexum+](https://github.com/rubtatex/nexum-plus), made
 | `guide`        | Installing and using Nexum+                   |
 | `integrations` | One page per official integration             |
 | `develop`      | Writing an integration, or a client of the API |
+| `images`       | Banner and screenshots of the interface        |
+| `scripts`      | What takes the screenshots again               |
 | `.vitepress`   | Menus, colours, settings of the site          |
 
 ## Preview and build

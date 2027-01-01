@@ -4,6 +4,11 @@ Nexum+ is a server with a web interface. It finds connected adult devices over U
 them on dashboards, and drives them by hand or with automations. You use it from the browser of a phone, a tablet or
 a computer on the same network.
 
+::: warning In development
+Nexum+ is still being developed and may have bugs. Before any real use, try everything with the device off the body:
+each control, your limits, and **Stop everything**.
+:::
+
 It runs on your own machine. There is no account to create on the internet, and your data stays on the machine. The
 server contacts GitHub to look for new versions of itself and of the community integrations you installed. It says
 only `nexum-plus` and its version number, and the daily checks can be turned off.
@@ -19,11 +24,6 @@ only `nexum-plus` and its version number, and the daily checks can be turned off
 
 The installer also accepts other systems that use systemd and glibc 2.28 or later. It warns you first.
 
-::: warning Status
-Nexum+ was installed and updated on one Raspberry Pi 4 only, and no integration has driven a real device yet. The page of
-each integration says so again where it matters.
-:::
-
 ## What it does not do
 
 **No access from outside your home.** Nexum+ is made for a local network. It uses plain HTTP: what goes through the
@@ -35,3 +35,12 @@ network is not encrypted, passwords and commands included. So:
 
 **It does not replace what a device needs to be safe.** Nexum+ stops devices as well as their protocol allows. It cannot stop
 one that it cannot reach. [Safety](/guide/safety) says exactly what happens in each case.
+
+## Disclaimer
+
+Nexum+ comes as it is, without any warranty, as its
+[licence](https://github.com/rubtatex/nexum-plus/blob/main/COPYING.LESSER) says. You use it at your own risk and under your
+own responsibility. Its authors and contributors cannot be held responsible for an injury, a damage or a loss caused by its
+use or its misuse, or by a device it drives.
+
+Follow what the maker of each device says about using it safely.

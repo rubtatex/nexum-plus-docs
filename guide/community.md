@@ -1,14 +1,10 @@
 # Community integrations
 
-Anyone can write an integration and publish it on GitHub. You install it from the page *Integrations*.
+Anyone can write an integration and publish it on GitHub. You install it from the page *Integrations*, in *Settings*.
 
 ::: danger Its code runs with all the rights of the server
 Nothing limits a community integration once it is enabled. It can read your data, drive every device and use the network. Install only
 code from people you trust.
-:::
-
-::: info Status
-The list of community integrations is empty: none has been published yet.
 :::
 
 ## Listed or not
@@ -18,9 +14,13 @@ The list of community integrations is empty: none has been published yet.
 | *Community* | It is in the list of the project. **It was accepted in the list, not audited** |
 | *Not in the list* | Someone gave the address of its repository |
 
+![The catalogue: official integrations, then a community one to install](../images/catalogue.png){width=560}
+
 ## Install one
 
 You need the right *Install community integrations*, which only an administrator has at first.
+
+![The confirmation asked before a community integration is installed](../images/integration-install.png){width=492}
 
 - From the list: under *Available*, press *Install*.
 - By address: in the menu next to the title, *Add by address*, then the GitHub repository as `owner/name`.
@@ -30,6 +30,8 @@ Nexum+ downloads it without running it, and shows what it is: version, repositor
 exactly what was shown.
 
 Then enable it and add your devices, as for any other.
+
+*Report a bug*, on the card of each integration, opens the issues of its own repository on GitHub.
 
 What the server checks: the file is the one GitHub announces, its content follows the rules of an integration, it holds no
 compiled program, and it does not pretend to be an official integration. It does **not** check what the code does.

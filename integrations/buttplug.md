@@ -2,10 +2,6 @@
 
 Drives the toys that are connected to [Intiface Central](https://intiface.com/central/) or Intiface Engine, over the network. Intiface knows how to speak to each toy.
 
-::: warning Status
-Not tried on real toys yet.
-:::
-
 ## What you need
 
 - Intiface Central or Intiface Engine, started, on this machine or another one of your network.

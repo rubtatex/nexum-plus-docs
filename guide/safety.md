@@ -12,6 +12,8 @@ can trap someone without a mechanical way out.
 
 **Stop everything** is at the top of every page. One press is enough: it asks nothing.
 
+![The red Stop everything button](../images/stop-button.png){width=205}
+
 1. Everything under way ends: values that are rising, patterns, commands that are waiting, automations.
 2. All devices are stopped at the same time, including those that Nexum+ believes unreachable. If a device
    has a stop command of its own, that is what it gets. Otherwise, or if that command fails, each of its controls goes to
@@ -35,6 +37,8 @@ The page of each [integration](/integrations/) says what is particular to a devi
 
 A red notice shows who stopped, when, and the result for each device:
 
+![Everything is stopped: each device confirmed it, and a button releases the stop](../images/stopped.png)
+
 | Result | Meaning |
 | --- | --- |
 | *stop confirmed* | The device acknowledged it |
@@ -42,7 +46,10 @@ A red notice shows who stopped, when, and the result for each device:
 | *stop not sent* | The device is out of reach or refused. **It may still be running** |
 | *stopping* | Under way |
 
-You can press **Stop everything** again at any time: everything is sent once more. If the interface cannot reach the server,
+The button itself says where the stop stands: *Stopping…*, then *Stopped*, or *Stop incomplete* as long as one device shows
+*stop sent, not confirmed* or *stop not sent*.
+
+You can press it again at any time: everything is sent once more. If the interface cannot reach the server,
 it says *Stop not sent*, and the button becomes *Stop everything again*.
 
 ### Releasing it
@@ -82,6 +89,8 @@ this setting, make the automation open the lock itself.
 ## Limits
 
 A limit holds for everyone and everything that sends a command: people, automations, other programs.
+
+![The limits of a device: the ceiling and the rise of each control](../images/limits.png){width=352}
 
 - **Ceiling**: the highest value the device can get. A command above it is lowered to it.
 - **Maximum rise**: how fast an intensity may go up, per second. Going down is never slowed.

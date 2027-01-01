@@ -3,10 +3,6 @@
 You need a machine that suits the [requirements](/guide/what-it-is#what-it-runs-on), connected to the internet, and a
 terminal on it: a keyboard and a screen, or SSH.
 
-::: warning Status
-The installation was tried on one machine only: a Raspberry Pi 4 under Debian 13, with files that did not come from GitHub. No release is published yet.
-:::
-
 ## Run the installer
 
 ```sh
@@ -30,10 +26,15 @@ Continue with the [first visit](/guide/first-visit).
 
 ## Open the interface
 
-From a browser on the same network, open one of the addresses the installer showed, for example
-`http://192.168.1.20`, or `http://192.168.1.20:8080` with another port than 80.
+From a browser on the same network, open **`http://nexum.local`**, or `http://nexum.local:8080` with another port than 80.
+The installer shows this address first, then the others.
 
-If the service `avahi-daemon` runs on the machine, its name works too: `http://raspberrypi.local`, with the name of your machine.
+- The server announces this name by itself: nothing else has to be installed.
+- A second Nexum+ on the same network is `http://nexum-2.local`, and keeps that name.
+- The first time, a browser may take two or three seconds to find the name.
+- If the name does not open, use the IP address the installer showed, for example `http://192.168.1.20`.
+
+The name is changed or turned off in [*Settings*, *System*](/guide/settings#name-on-the-network).
 
 ## Where things are
 

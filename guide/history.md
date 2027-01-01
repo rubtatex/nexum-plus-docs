@@ -10,6 +10,8 @@ everything**, for all accounts and all devices.
 
 ## The log
 
+![The log: who did what, with a command that was limited and another that was refused](../images/log.png){width=600}
+
 On the page *Log*, each line says who, which device, what, and when. It holds:
 
 - commands, with the account, the access token or the automation behind each. Commands that follow each other within 5 seconds, from the same author on the same control, make one line of a minute
@@ -27,6 +29,8 @@ it ended and the commands it refused.
 The curves of a device are at the bottom of its page: the last hour, 24 hours, 7 days or 30 days. They hold the numbers it measures, and
 the value of its intensities, positions, settings and switches.
 
+![The curve of a channel over the last 24 hours](../images/history.png)
+
 A point covers 10 seconds. After two days, 5 minutes.
 
 **A gap is not a fault.** Some devices only tell a value when they are asked. Nexum+ asks only while someone looks at the device or an automation needs
@@ -34,7 +38,7 @@ the value, to spare its battery. There is also a gap while the device was unreac
 
 ## Settings
 
-They are in *System*, under *Log and history*.
+They are in *Settings*, on the page *System*, under *Log and history*.
 
 - **Recording** turns both off and on.
 - **Kept for**: 1, 7, 14, 30, 90, 180 or 365 days. 30 at first.
